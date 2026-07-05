@@ -30,6 +30,23 @@ I use these tools every day. I open-sourced them because most researchers follow
 
 ---
 
+## 📡 New: [AI Signal](https://github.com/Benboerba620/ai-signal) — 给你的 AI Agent 订一份 AI 日报
+
+**每天从做事的人、写代码的人、下注的人那里，捕捉 AI 一线的真实信号，而不是二手转述。**
+
+一线播客（含全文字幕）+ 精选推特账号 + arXiv 最新论文，中央每天自动抓取；你的 Agent 读取 JSON，按你的语言、详细程度和推送偏好生成日报。看完还能让 Agent 基于全文字幕展开任意一期长播客。
+
+对你的 AI Agent（OpenClaw / Claude Code / Cursor / WorkBuddy / Codex）说一句话就能装好：
+
+> **帮我安装 https://github.com/Benboerba620/ai-signal**
+
+不需要内容 API key，大陆网络无代理也能每天收到更新。**这份信息源清单本身就是产品**——筛选标准只有一个：这个人说的话，值不值得我每天花时间看。
+
+[![AI Signal stars](https://img.shields.io/github/stars/Benboerba620/ai-signal?style=social)](https://github.com/Benboerba620/ai-signal)
+[![Last commit](https://img.shields.io/github/last-commit/Benboerba620/ai-signal?label=updated)](https://github.com/Benboerba620/ai-signal)
+
+---
+
 ## Start here: my AI research stack
 
 如果你也想搭一个"能每天用"的 AI 投研工作台，建议从这里开始：
