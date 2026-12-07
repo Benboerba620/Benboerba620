@@ -90,7 +90,7 @@ I use these tools every day. I open-sourced them because most researchers follow
 
 ## Strategy demo
 
-### 📉 [ah-value-reversion](https://github.com/Benboerba620/ah-value-reversion)
+### 📉 [策略可视化（ah-value-reversion）](https://github.com/Benboerba620/ah-value-reversion)
 
 A 股和港股的「价值回归」策略演示看板：估值跌到自身历史低位 → 排除金融地产 → 现金流筛选 → AI 写「为什么便宜」的原因卡 → 网格买入回放和监控。
 
