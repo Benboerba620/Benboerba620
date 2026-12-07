@@ -90,14 +90,14 @@ I use these tools every day. I open-sourced them because most researchers follow
 
 ## Strategy demo
 
-### 📉 [策略可视化（strategy-visualizer）](https://github.com/Benboerba620/strategy-visualizer)
+### 📉 [策略可视化（visual-stock）](https://github.com/Benboerba620/visual-stock)
 
 A 股和港股的「价值回归」策略演示看板：估值跌到自身历史低位 → 排除金融地产 → 现金流筛选 → AI 写「为什么便宜」的原因卡 → 网格买入回放和监控。
 
 数据全部来自免费的 AKShare，不用注册。门槛都在一个 YAML 文件里，交给你的 AI 用大白话就能改；也能照模板接自己的数据源。这是策略演示，不是投资建议。
 
-[![strategy-visualizer stars](https://img.shields.io/github/stars/Benboerba620/strategy-visualizer?style=social)](https://github.com/Benboerba620/strategy-visualizer)
-[![Last commit](https://img.shields.io/github/last-commit/Benboerba620/strategy-visualizer?label=updated)](https://github.com/Benboerba620/strategy-visualizer)
+[![visual-stock stars](https://img.shields.io/github/stars/Benboerba620/visual-stock?style=social)](https://github.com/Benboerba620/visual-stock)
+[![Last commit](https://img.shields.io/github/last-commit/Benboerba620/visual-stock?label=updated)](https://github.com/Benboerba620/visual-stock)
 
 ---
 
